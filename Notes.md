@@ -1,0 +1,13 @@
+
+# Cmd Line
+
+To adapt to my dataset, I changed the default options in the dataset
+
+Otherwise most of my contribution was used to adapt mpii.lua to write tzionas.lua
+
+To launch the training so as to produce the .h5 files necessary for the visualizations in hand-demo.ipynb use : 
+
+```
+th main.lua -expID test-run -trainBatch 2 -nEpochs 10 -saveHeatmaps -saveInput -finalPredictions
+```
+
