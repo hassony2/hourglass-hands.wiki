@@ -11,3 +11,6 @@ To launch the training so as to produce the .h5 files necessary for the visualiz
 th main.lua -expID test-run -trainBatch 2 -nEpochs 10 -saveHeatmaps -saveInput -finalPredictions
 ```
 
+```
+th main.lua -expID test-run -trainBatch 2 -trainIters 4000 -validBatch 2 -validIters 1000 -nEpochs 10 -saveHeatmaps -saveInput -finalPredictions
+```
