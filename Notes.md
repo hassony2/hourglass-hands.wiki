@@ -14,3 +14,9 @@ th main.lua -expID test-run -trainBatch 2 -nEpochs 10 -saveHeatmaps -saveInput -
 ```
 th main.lua -expID test-run -trainBatch 2 -trainIters 4000 -validBatch 2 -validIters 1000 -nEpochs 10 -saveHeatmaps -saveInput -finalPredictions
 ```
+
+# Dataset
+
+## Create symlink between data folder and repo data folder, in my case
+
+`ln -s /sequoia/data1/yhasson/datasets/annots/ data/annots`
