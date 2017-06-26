@@ -3,7 +3,7 @@
 
 To adapt to my dataset, I changed the default options in the dataset
 
-Otherwise most of my contribution was used to adapt mpii.lua to write tzionas.lua
+Otherwise most of my contribution was used to adapt mpii.lua to write tzionas.lua and synthetic.lua
 
 To launch the training so as to produce the .h5 files necessary for the visualizations in hand-demo.ipynb use : 
 
