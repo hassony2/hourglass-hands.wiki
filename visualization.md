@@ -1,0 +1,1 @@
+You can visualize the training of your network using the [src/misc/monitor_experiments.py](src/misc/monitor_experiments.py) script
