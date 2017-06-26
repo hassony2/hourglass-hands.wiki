@@ -12,3 +12,14 @@ from src/misc folder, launch
 `python2 monitor_experiments synthetic test-run 0`
 
 This will monitor the test-run experiment launched for the synthetic dataset (read the logs stored in exp/synthetic/test-run)
+
+## Visualization when training on server
+
+On local machine
+
+`xhost +`
+
+connect to remote by using
+
+`ssh -AX sequoia`
+
