@@ -9,7 +9,7 @@ I have adapted it so that the dataset name is not hardcoded (before, hard-coded 
 
 from src/misc folder, launch
 
-`python2 monitor_experiments synthetic test-run 0`
+`python2 monitor_experiments.py synthetic test-run 0`
 
 This will monitor the test-run experiment launched for the synthetic dataset (read the logs stored in exp/synthetic/test-run)
 
